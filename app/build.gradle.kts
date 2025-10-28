@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "mx.edu.utng.mdp.database"
+    namespace = "mx.edu.utng.jdrj.database"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "mx.edu.utng.mdp.database"
+        applicationId = "mx.edu.utng.jdrj.database"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

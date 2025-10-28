@@ -1,4 +1,4 @@
-package mx.edu.utng.mdp.database.ui.theme
+package mx.edu.utng.jdrj.database.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

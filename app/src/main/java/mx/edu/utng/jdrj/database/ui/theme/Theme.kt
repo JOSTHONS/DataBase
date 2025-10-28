@@ -1,6 +1,5 @@
-package mx.edu.utng.mdp.database.ui.theme
+package mx.edu.utng.jdrj.database.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

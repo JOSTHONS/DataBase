@@ -1,4 +1,4 @@
-package mx.edu.utng.mdp.database
+package mx.edu.utng.jdrj.database
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -6,7 +6,6 @@ import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -14,9 +13,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
-import mx.edu.utng.mdp.database.data.local.dao.PostDao
-import mx.edu.utng.mdp.database.data.local.database.AppDatabase
-import mx.edu.utng.mdp.database.data.local.entity.PostEntity
+import mx.edu.utng.jdrj.database.data.local.dao.PostDao
+import mx.edu.utng.jdrj.database.data.local.database.AppDatabase
+import mx.edu.utng.jdrj.database.data.local.entity.PostEntity
 
 
 class MainActivity : ComponentActivity() {

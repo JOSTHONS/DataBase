@@ -1,4 +1,4 @@
-package mx.edu.utng.mdp.database.data.local.entity
+package mx.edu.utng.jdrj.database.data.local.entity
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

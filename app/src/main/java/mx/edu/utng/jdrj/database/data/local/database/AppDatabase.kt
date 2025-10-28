@@ -1,11 +1,11 @@
-package mx.edu.utng.mdp.database.data.local.database
+package mx.edu.utng.jdrj.database.data.local.database
 
 import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
-import mx.edu.utng.mdp.database.data.local.dao.PostDao
-import mx.edu.utng.mdp.database.data.local.entity.PostEntity
+import mx.edu.utng.jdrj.database.data.local.dao.PostDao
+import mx.edu.utng.jdrj.database.data.local.entity.PostEntity
 
 @Database(entities = [PostEntity::class], version = 1)
 abstract class AppDatabase : RoomDatabase() {

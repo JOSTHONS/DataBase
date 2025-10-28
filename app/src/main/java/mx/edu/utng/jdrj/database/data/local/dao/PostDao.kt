@@ -1,10 +1,10 @@
-package mx.edu.utng.mdp.database.data.local.dao
+package mx.edu.utng.jdrj.database.data.local.dao
 
 import androidx.room.Dao
 import androidx.room.Delete
 import androidx.room.Insert
 import androidx.room.Query
-import mx.edu.utng.mdp.database.data.local.entity.PostEntity
+import mx.edu.utng.jdrj.database.data.local.entity.PostEntity
 
 @Dao
 interface PostDao {

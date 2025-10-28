@@ -1,4 +1,4 @@
-package mx.edu.utng.mdp.database
+package mx.edu.utng.jdrj.database
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
